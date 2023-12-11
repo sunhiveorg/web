@@ -1,34 +1,28 @@
 export const itemData = [
     {
-        img: 'https://images.unsplash.com/photo-1551963831-b3b1ca40c98e',
-        title: 'Breakfast',
-
-        featured: true,
-    },
-    {
-        img: 'https://images.unsplash.com/photo-1551782450-a2132b4ba21d',
-        title: 'Burger',
+        img: 'https://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg',
+        title: 'Arduino Master',
 
     },
     {
-        img: 'https://images.unsplash.com/photo-1522770179533-24471fcdba45',
-        title: 'Camera',
+        img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/React_Logo_SVG.svg/768px-React_Logo_SVG.svg.png',
+        title: 'Frontend Developer',
 
     },
     {
-        img: 'https://images.unsplash.com/photo-1444418776041-9c7e33cc5a9c',
-        title: 'Coffee',
+        img: 'https://upload.wikimedia.org/wikipedia/commons/2/29/Postgresql_elephant.svg',
+        title: 'Database Manager',
+
+    },
+    {
+        img: 'https://upload.wikimedia.org/wikipedia/commons/5/5c/Condenser_microphone.svg',
+        title: 'Audio Engineer',
         author: '@Ben Lancry',
     },
     {
-        img: 'https://images.unsplash.com/photo-1533827432537-70133748f5c8',
-        title: 'Hats',
+        img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Spring_Boot.svg/768px-Spring_Boot.svg.png',
+        title: 'Backend developer',
         author: '@Oleksii Demydenko',
-    },
-    {
-        img: 'https://images.unsplash.com/photo-1533827432537-70133748f5c8',
-        title: 'Hats',
-        author: '@Bee',
     },
 ]
 export default itemData;
